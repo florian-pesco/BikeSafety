@@ -1,6 +1,6 @@
 # Android App
 
-This folder contains the Android application for the bicycle safety prototype.
+This folder contains the Android application for the bicycle safety prototype. It is based on [YOLOv8-TfLite-Object-Detector](https://github.com/surendramaran/YOLOv8-TfLite-Object-Detector) by Surendra Maran (see Credits in the main README).
 
 The app uses the rear camera to detect vehicles, tracks the largest relevant detection across frames, estimates the current threat level, and sends the threat level to the Control ESP over WiFi.
 

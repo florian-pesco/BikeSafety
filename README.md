@@ -129,6 +129,10 @@ http://192.168.4.1/api/threat?level=0
 
 5. Watch the Control ESP serial monitor at `115200` baud. It prints every received request and every forwarded ESP-NOW command.
 
+## Credits
+
+The Android app is based on [YOLOv8-TfLite-Object-Detector](https://github.com/surendramaran/YOLOv8-TfLite-Object-Detector) by [Surendra Maran](https://github.com/surendramaran). That sample app provided the CameraX setup, TensorFlow Lite YOLO inference and the bounding box overlay. That is also why the package name is still `com.surendramaran.yolov8tflite`. Vehicle tracking, threat evaluation, WiFi communication with the ESP32 and the status overlay were added for this prototype. The original repository does not state a license.
+
 ## Notes
 
 - The Android device must be connected to the `BikePrototype` WiFi network before starting the full app test.
